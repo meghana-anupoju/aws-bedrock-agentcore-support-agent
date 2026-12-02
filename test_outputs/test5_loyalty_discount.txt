@@ -1,0 +1,38 @@
+Test 5 — Loyalty Discount Calculation (Code Interpreter)
+Command:
+  agentcore invoke '{"prompt": "I am a Gold member with 4250 points. Calculate my discount on a $150 standard order.", "customer_id": "CUST-123", "session_id": "t5"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 5a3cc82d-b88c-4ae2-9f05-35eb1d6319d4                               │
+│ Request ID: 1d7e4807-c502-45ef-bd65-613c5fe7e44d                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+Here's your loyalty discount breakdown for the $150 standard order:
+
+- **Original total:** $150.00
+- **Points redeemed:** 4,000 points
+- **Points discount:** $40.00
+- **Subtotal after points:** $110.00
+- **Gold tier discount:** 10% ($11.00)
+- **Final total:** $99.00
+- **Total savings:** $51.00
+
+**Loyalty points summary:**
+- **Points earned on this purchase:** 99 points
+- **Remaining points:** 250 points
+- **New points balance:** 349 points
+
+Your Gold membership provided an additional 10% discount on top of your points 
+redemption, bringing your final order total down to $99.00.
+

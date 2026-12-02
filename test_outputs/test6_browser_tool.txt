@@ -1,0 +1,24 @@
+Test 6 — Browser Tool
+Command:
+  agentcore invoke '{"prompt": "Go to https://www.udacity.com and tell me the page title.", "customer_id": "CUST-123", "session_id": "t6"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: a5d6583d-41a2-449c-83e6-1759c37ec782                               │
+│ Request ID: 17ccb8d6-2bf5-41b9-8f6e-7e5114230eae                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+The page title of https://www.udacity.com is:
+
+**"Learn the Latest Tech Skills; Advance Your Career | Udacity"**
+

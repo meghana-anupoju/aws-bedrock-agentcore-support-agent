@@ -1,0 +1,23 @@
+Test 4 (Session B) — Long-Term Memory Recall
+Command:
+  agentcore invoke '{"prompt": "Do you remember my name and communication preference?", "customer_id": "CUST-123", "session_id": "s-B"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 4075ba65-f6a1-4ad9-8c9c-cfaf7d055893                               │
+│ Request ID: d7f8001f-9a31-4bc2-9bfe-25311a9d5311                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+Hello Jane! I remember your name and that you prefer concise responses. How can
+I assist you today?
+

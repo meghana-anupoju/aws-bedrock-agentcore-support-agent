@@ -1,0 +1,36 @@
+Test 2 — Refund Processing
+Command:
+  agentcore invoke '{"prompt": "I want to return my Kindle Paperwhite (ORD-002). Please initiate a refund.", "customer_id": "CUST-123", "session_id": "t2"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 5a3cc82d-b88c-4ae2-9f05-35eb1d6319d4                               │
+│ Request ID: 241ddbf0-0050-4764-84a1-d9a704bbe51a                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+Perfect! Your refund has been successfully processed.
+
+**Refund Summary:**
+- **Order ID:** ORD-002 (Kindle Paperwhite)
+- **Refund ID:** REF-0ID2BR43
+- **Status:** Approved
+- **Amount:** $0 (full refund)
+- **Message:** Credit appears in 3-5 business days
+- **Created:** December 2, 2026 at 7:21 AM UTC
+
+The refund has been fully approved, and you should see the credit reflected in 
+your account within 3-5 business days. Since the refund amount shows $0, this 
+indicates a full refund of your original purchase amount.
+
+Is there anything else I can help you with regarding your return?
+

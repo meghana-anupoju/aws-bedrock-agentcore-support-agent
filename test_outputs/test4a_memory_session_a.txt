@@ -1,0 +1,22 @@
+Test 4 (Session A) — Long-Term Memory Store
+Command:
+  agentcore invoke '{"prompt": "Hi, I am Jane. I prefer concise responses.", "customer_id": "CUST-123", "session_id": "s-A"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 5a3cc82d-b88c-4ae2-9f05-35eb1d6319d4                               │
+│ Request ID: 96838dc1-a330-4ab7-9908-f489bca4ae16                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+Hello Jane! I’ll keep my responses concise. How can I assist you today?
+

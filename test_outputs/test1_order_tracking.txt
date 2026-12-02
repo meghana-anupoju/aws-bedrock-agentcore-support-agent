@@ -1,0 +1,32 @@
+Test 1 — Order Tracking
+Command:
+  agentcore invoke '{"prompt": "Can you track order ORD-001?", "customer_id": "CUST-123", "session_id": "t1"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 5a3cc82d-b88c-4ae2-9f05-35eb1d6319d4                               │
+│ Request ID: 12282b35-7dff-4206-a8c5-ba29e3c9d468                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+I can confirm that order **ORD-001** has been shipped! Here are the details:
+
+**Order Status:** SHIPPED  
+**Items:**  
+- Wireless Headphones Pro (1 x $89.99)  
+**Total:** $89.99  
+**Carrier:** UPS  
+**Tracking Number:** TRK987654321  
+**Estimated Delivery:** December 4, 2026  
+
+You can use the tracking number with UPS to monitor the package's progress.
+

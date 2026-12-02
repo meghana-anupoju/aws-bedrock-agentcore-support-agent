@@ -1,0 +1,41 @@
+Test 3 — Knowledge Base (RAG)
+Command:
+  agentcore invoke '{"prompt": "What are the benefits of the Platinum loyalty tier?", "customer_id": "CUST-123", "session_id": "t3"}'
+
+Output (exit_code=0):
+┌────────────────────────── customer_support_agent ───────────────────────────┐
+│ Session: 5a3cc82d-b88c-4ae2-9f05-35eb1d6319d4                               │
+│ Request ID: 384791f6-1a08-4a1d-920a-19f5e3986120                            │
+│ ARN:                                                                        │
+│ arn:aws:bedrock-agentcore:us-east-1:571178139155:runtime/customer_support_a │
+│ gent-yM7k6X8o6J                                                             │
+│ Logs: aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --follow                │
+│       aws logs tail                                                         │
+│ /aws/bedrock-agentcore/runtimes/customer_support_agent-yM7k6X8o6J-DEFAULT   │
+│ --log-stream-name-prefix "2026/12/02/[runtime-logs" --since 1h              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Response:
+Based on the information retrieved, here are the benefits of the Platinum 
+loyalty tier:
+
+**Platinum Loyalty Tier Benefits:**
+- **Free same-day shipping** - Faster delivery than Gold tier's free expedited 
+shipping
+- **15% discount** - Higher discount than Gold tier's 10% discount  
+- **Priority customer support** - Better support experience compared to Gold 
+tier
+
+The Platinum tier requires **5000 or more points** to achieve. The program also
+includes:
+- **Earning points**: Standard items earn 1 point per $1 spent, Amazon devices 
+earn 2 points per $1 spent, and Amazon Fresh earns 5 points per $1 spent
+- **Redeeming points**: 100 points equals $1 discount, with a minimum 
+redemption of 500 points
+- **Points validity**: Points are valid for 2 years from the date earned
+
+Would you like any additional information about the loyalty program or the 
+Platinum tier?
+
